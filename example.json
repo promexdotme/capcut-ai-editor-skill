@@ -1,0 +1,15 @@
+{
+  "title": "The Lighthouse That Blinked",
+  "ratio": "9:16",
+  "shots": {
+    "shore": "Tall red lighthouse with a brass lantern on a tiny island at dusk. Keep the lower fifth clear.",
+    "window": "Close view of the brass lantern. A keeper in a yellow coat rests a hand on the sill.",
+    "sea": "The same red tower shines over dark waves. A tiny fishing boat flashes a light in reply."
+  },
+  "lines": [
+    {"id":"01","voice":"keeper","text":"Why do you close your eye every night?","shot":"shore","motion":"push","pause_ms":350},
+    {"id":"02","voice":"tower","text":"Because when it gets dark, I can't see who is out there.","shot":"window","pause_ms":450},
+    {"id":"03","voice":"keeper","text":"Try blinking hello.","shot":"window","pause_ms":700},
+    {"id":"04","voice":"tower","text":"Oh! Somebody blinked back.","shot":"sea","motion":"pull","pause_ms":800}
+  ]
+}
